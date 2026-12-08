@@ -36,7 +36,8 @@ The game was made over two days, November 8–9, 2026, in about **18 hours** in 
 
 The game was first built as a complete working prototype and tested on a device. After that, the code was refactored to the documented architecture and code rules. The core rules and generators survived mostly unchanged; the integration, DI and flow layers were rebuilt.
 
-During development, the AI tools listed below produced the assets and the code in parallel with the human direction.
+During development, I designed the architecture, rules and code standards;
+AI agents implemented parts of it under my review. Every system here is mine to explain.
 
 ## Tech stack
 
